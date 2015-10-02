@@ -9,5 +9,4 @@ Check out the branch or tag you want to build:
 Then issue the following two commands:
 
 	$ make ARCH=arm bb.org_defconfig
-
 	$ make ARCH=arm CROSS_COMPILE="bin/arm-" KBUILD_DEBARCH=armhf KDEB_SOURCENAME=linux-upstream KDEB_CHANGELOG_DIST=unstable LOCALVERSION=-cross KDEB_PKGVERSION=1cross deb-pkg
